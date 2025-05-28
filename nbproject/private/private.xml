@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/hpx360/OneDrive/Documents/NetBeansProjects/StationServiceApp/src/com/stationservice/main/Main.java</file>
+            <file>file:/C:/Users/hpx360/OneDrive/Documents/NetBeansProjects/StationServiceApp/src/com/stationservice/model/Role.java</file>
+            <file>file:/C:/Users/hpx360/OneDrive/Documents/NetBeansProjects/StationServiceApp/src/com/stationservice/model/Utilisateur.java</file>
+            <file>file:/C:/Users/hpx360/OneDrive/Documents/NetBeansProjects/StationServiceApp/src/com/stationservice/model/Carburant.java</file>
+            <file>file:/C:/Users/hpx360/OneDrive/Documents/NetBeansProjects/StationServiceApp/src/com/stationservice/model/Produit.java</file>
+            <file>file:/C:/Users/hpx360/OneDrive/Documents/NetBeansProjects/StationServiceApp/src/com/stationservice/model/Pompe.java</file>
+            <file>file:/C:/Users/hpx360/OneDrive/Documents/NetBeansProjects/StationServiceApp/src/com/stationservice/model/VenteCarburant.java</file>
+            <file>file:/C:/Users/hpx360/OneDrive/Documents/NetBeansProjects/StationServiceApp/src/com/stationservice/model/VenteProduit.java</file>
+            <file>file:/C:/Users/hpx360/OneDrive/Documents/NetBeansProjects/StationServiceApp/src/com/stationservice/model/Entretien.java</file>
+            <file>file:/C:/Users/hpx360/OneDrive/Documents/NetBeansProjects/StationServiceApp/src/com/stationservice/config/DBConnection.java</file>
+            <file>file:/C:/Users/hpx360/OneDrive/Documents/NetBeansProjects/StationServiceApp/src/com/stationservice/exceptions/DAOException.java</file>
+            <file>file:/C:/Users/hpx360/OneDrive/Documents/NetBeansProjects/StationServiceApp/src/com/stationservice/dao/CarburantDAO.java</file>
+            <file>file:/C:/Users/hpx360/OneDrive/Documents/NetBeansProjects/StationServiceApp/src/com/stationservice/dao/UtilisateurDAO.java</file>
+            <file>file:/C:/Users/hpx360/OneDrive/Documents/NetBeansProjects/StationServiceApp/src/com/stationservice/dao/ProduitDAO.java</file>
+            <file>file:/C:/Users/hpx360/OneDrive/Documents/NetBeansProjects/StationServiceApp/src/com/stationservice/dao/PompeDAO.java</file>
+            <file>file:/C:/Users/hpx360/OneDrive/Documents/NetBeansProjects/StationServiceApp/src/com/stationservice/utils/DateUtil.java</file>
+            <file>file:/C:/Users/hpx360/OneDrive/Documents/NetBeansProjects/StationServiceApp/src/com/stationservice/utils/AlertUtil.java</file>
+            <file>file:/C:/Users/hpx360/OneDrive/Documents/NetBeansProjects/StationServiceApp/src/com/stationservice/utils/Validator.java</file>
+            <file>file:/C:/Users/hpx360/OneDrive/Documents/NetBeansProjects/StationServiceApp/src/com/stationservice/view/LoginView.java</file>
+            <file>file:/C:/Users/hpx360/OneDrive/Documents/NetBeansProjects/StationServiceApp/src/com/stationservice/view/DashboardView.java</file>
+            <file>file:/C:/Users/hpx360/OneDrive/Documents/NetBeansProjects/StationServiceApp/src/com/stationservice/controller/AuthController.java</file>
+            <file>file:/C:/Users/hpx360/OneDrive/Documents/NetBeansProjects/StationServiceApp/src/com/stationservice/dao/RoleDAO.java</file>
+        </group>
+    </open-files>
+</project-private>
