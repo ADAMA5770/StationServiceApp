@@ -25,6 +25,13 @@
             <file>file:/C:/Users/hpx360/OneDrive/Documents/NetBeansProjects/StationServiceApp/src/com/stationservice/view/DashboardView.java</file>
             <file>file:/C:/Users/hpx360/OneDrive/Documents/NetBeansProjects/StationServiceApp/src/com/stationservice/controller/AuthController.java</file>
             <file>file:/C:/Users/hpx360/OneDrive/Documents/NetBeansProjects/StationServiceApp/src/com/stationservice/dao/RoleDAO.java</file>
+            <file>file:/C:/Users/hpx360/OneDrive/Documents/NetBeansProjects/StationServiceApp/src/SQLException.java</file>
+            <file>file:/C:/Users/hpx360/OneDrive/Documents/NetBeansProjects/StationServiceApp/src/com/stationservice/dao/VenteProduitDAO.java</file>
+            <file>file:/C:/Users/hpx360/OneDrive/Documents/NetBeansProjects/StationServiceApp/src/VenteCarburantDAO/java.java</file>
+            <file>file:/C:/Users/hpx360/OneDrive/Documents/NetBeansProjects/StationServiceApp/src/com/stationservice/dao/VenteCarburantDAO.java</file>
+            <file>file:/C:/Users/hpx360/OneDrive/Documents/NetBeansProjects/StationServiceApp/src/com/stationservice/view/VenteCarburantChartView.java</file>
+            <file>file:/C:/Users/hpx360/OneDrive/Documents/NetBeansProjects/StationServiceApp/src/com/stationservice/view/VenteProduitChartView.java</file>
+            <file>file:/C:/Users/hpx360/OneDrive/Documents/NetBeansProjects/StationServiceApp/src/com/stationservice/view/BoutiqueView.java</file>
         </group>
     </open-files>
 </project-private>

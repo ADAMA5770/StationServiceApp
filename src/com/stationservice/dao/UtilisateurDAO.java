@@ -99,6 +99,31 @@ public class UtilisateurDAO {
         return utilisateurs;
     }
     
+    
+    
+    
+    /**
+ * Compter le nombre total d'utilisateurs
+ */
+public int getNombreUtilisateurs() throws DAOException {
+    String sql = "SELECT COUNT(*) FROM utilisateurs";
+
+    try (PreparedStatement stmt = connection.prepareStatement(sql);
+         ResultSet rs = stmt.executeQuery()) {
+
+        if (rs.next()) {
+            return rs.getInt(1);
+        }
+
+    } catch (SQLException e) {
+        throw new DAOException("Erreur lors du comptage des utilisateurs", e);
+    }
+
+    return 0;
+}
+
+    
+    
     /**
      * Ajouter un nouvel utilisateur
      */
