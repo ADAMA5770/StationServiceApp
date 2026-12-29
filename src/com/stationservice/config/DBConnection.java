@@ -9,11 +9,16 @@ import java.sql.SQLException;
  */
 public class DBConnection {
     
-    // Paramètres de connexion - MODIFIEZ SELON VOTRE CONFIGURATION
-    private static final String URL = "jdbc:mysql://localhost:3306/station_service";
-    private static final String USERNAME = "root"; // Votre nom d'utilisateur MySQL
-    private static final String PASSWORD = "";     // Votre mot de passe MySQL
+    // Paramètres de connexion, lus dans les variables d'environnement
+    private static final String URL = lire("DB_URL", "jdbc:mysql://localhost:3306/station_service");
+    private static final String USERNAME = lire("DB_USERNAME", "root");
+    private static final String PASSWORD = lire("DB_PASSWORD", "");
     
+    private static String lire(String nom, String defaut) {
+        String valeur = System.getenv(nom);
+        return valeur == null || valeur.isBlank() ? defaut : valeur;
+    }
+
     // Instance unique (Singleton)
     private static DBConnection instance;
     private Connection connection;
